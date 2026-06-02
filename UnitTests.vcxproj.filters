@@ -1,0 +1,964 @@
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\WebSettings.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Stepper.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\EnumItem.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\Authentication.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\Commands.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\UartTypes.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\System.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Uart.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Probe.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\WifiServices.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\Completer.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\BESCSpindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\YL620Spindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\WifiConfig.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\InputFile.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\TelnetServer.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Pins\PinCapabilities.h">
+      <Filter>src\Pins</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Machine\SPIBus.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Limits.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\HandlerType.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Kinematics\CoreXY.h">
+      <Filter>src\Kinematics</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\PWMSpindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Machine\WifiAPConfig.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\HandlerBase.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Motors\Solenoid.h">
+      <Filter>src\Motors</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\HuanyangSpindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\NutsBolts.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Motors\RcServo.h">
+      <Filter>src\Motors</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\Generator.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Motors\NullMotor.h">
+      <Filter>src\Motors</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\Validator.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\StackTrace\AssertionFailed.h">
+      <Filter>src\StackTrace</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\RuntimeSetting.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\VFDSpindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Machine\Axis.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Motors\Servo.h">
+      <Filter>src\Motors</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Pins\I2SOPinDetail.h">
+      <Filter>src\Pins</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\StringStream.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\AfterParse.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Motors\MotorDriver.h">
+      <Filter>src\Motors</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Machine\WifiConfig.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\NoFile.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\NotificationsService.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\xmodem.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Pins\PinDetail.h">
+      <Filter>src\Pins</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\GCode.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Machine\Homing.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\SDCard.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Custom\oled_io.h">
+      <Filter>src\Custom</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Stepping.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\lineedit.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\Parser.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Report.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\Spindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Platform.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Settings.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Machine\Motor.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\FileStream.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Machine\Axes.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\LegacySettingHandler.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\CoolantControl.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Machine\I2SOBus.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\WebClient.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Motors\Dynamixel2.h">
+      <Filter>src\Motors</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\DacSpindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\CPUMap.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\PinMapper.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\NullSpindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Pins\VoidPinDetail.h">
+      <Filter>src\Pins</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\I2SOut.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Kinematics\Kinematics.h">
+      <Filter>src\Kinematics</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\Tokenizer.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Error.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Pins\GPIOPinDetail.h">
+      <Filter>src\Pins</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\MyIOStream.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Motors\RcServoSettings.h">
+      <Filter>src\Motors</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Machine\MachineConfig.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\ParseException.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Regex.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\WebSettings.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Stepper.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\EnumItem.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\Authentication.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\Commands.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\UartTypes.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\System.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Uart.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Probe.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\WifiServices.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\Completer.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\BESCSpindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\YL620Spindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\WifiConfig.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\InputFile.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\TelnetServer.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Pin.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\JsonGenerator.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\SpindleDatatypes.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Machine\UserOutputs.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Pins\LedcPin.h">
+      <Filter>src\Pins</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\ParserHandler.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Jog.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\StepperPrivate.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Kinematics\Cartesian.h">
+      <Filter>src\Kinematics</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Pins\PinOptionsParser.h">
+      <Filter>src\Pins</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Configuration\TokenState.h">
+      <Filter>src\Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\WebUI\Serial2Socket.h">
+      <Filter>src\WebUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Pins\ErrorPinDetail.h">
+      <Filter>src\Pins</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Spindles\H2ASpindle.h">
+      <Filter>src\Spindles</Filter>
+    </ClInclude>
+    <ClInclude Include="Arabesque\src\Protocol.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\FS.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\FSImpl.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\IPAddress.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\nvs.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\Print.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\Printable.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\SD.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\SoftwareGPIO.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\SPI.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\SPIFFS.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\Stream.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\WString.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\Arduino.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\Capture.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\Esp.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp_attr.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp_err.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp_system.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp32-hal.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp32-hal-cpu.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp32-hal-dac.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp32-hal-gpio.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp32-hal-ledc.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp32-hal-matrix.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp32-hal-timer.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="FluidNC\test\TestFramework.h">
+      <Filter>test</Filter>
+    </ClInclude>
+    <ClInclude Include="FluidNC\test\TestFactory.h">
+      <Filter>test</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\xtensa\core-macros.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\driver\dac.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\soc\dport_reg.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\freertos\FreeRTOS.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\freertos\FreeRTOSTypes.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\soc\gpio_sig_map.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\soc\io_mux_reg.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\driver\ledc.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\soc\ledc_struct.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\freertos\Queue.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\driver\rmt.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\soc\rtc.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\freertos\task.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\TMC\TMCStepper.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\TMC\TMCStepper_UTILITY.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\driver\uart.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\soc\uart_reg.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\Wire.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="FluidNC\src\StartupLog.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="FluidNC\src\Machine\I2CBus.h">
+      <Filter>src\Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="FluidNC\src\Extenders\PinExtender.h">
+      <Filter>src\Extenders</Filter>
+    </ClInclude>
+    <ClInclude Include="FluidNC\src\Extenders\PinExtenderDriver.h">
+      <Filter>src\Extenders</Filter>
+    </ClInclude>
+    <ClInclude Include="FluidNC\src\Extenders\Extenders.h">
+      <Filter>src\Extenders</Filter>
+    </ClInclude>
+    <ClInclude Include="FluidNC\src\Pins\ExtPinDetail.h">
+      <Filter>src\Pins</Filter>
+    </ClInclude>
+    <ClInclude Include="X86TestSupport\TestSupport\esp32-hal-i2c.h">
+      <Filter>X86TestSupport</Filter>
+    </ClInclude>
+    <ClInclude Include="FluidNC\src\Extenders\I2CExtender.h">
+      <Filter>src\Extenders</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="FluidNC\src\System.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\BESCSpindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\SettingsDefinitions.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Machine\Axes.cpp">
+      <Filter>src\Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\FileStream.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\ControlPin.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Machine\Axis.cpp">
+      <Filter>src\Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Settings.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Configuration\JsonGenerator.cpp">
+      <Filter>src\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Machine\Motor.cpp">
+      <Filter>src\Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\MotionControl.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\ProcessSettings.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Motors\Servo.cpp">
+      <Filter>src\Motors</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\WifiServices.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Regex.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\InputFile.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Custom\oled_basic.cpp">
+      <Filter>src\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Kinematics\Kinematics.cpp">
+      <Filter>src\Kinematics</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\OnOffSpindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Stepping.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Kinematics\CoreXY.cpp">
+      <Filter>src\Kinematics</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\DacSpindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\PinDetail.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\HuanyangSpindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Report.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\NutsBolts.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\WebClient.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\H2ASpindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Motors\Dynamixel2.cpp">
+      <Filter>src\Motors</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Configuration\RuntimeSetting.cpp">
+      <Filter>src\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\StackTrace\AssertionFailed.cpp">
+      <Filter>src\StackTrace</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\PinMapper.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Uart.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Motors\RcServo.cpp">
+      <Filter>src\Motors</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Error.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\I2SOPinDetail.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Configuration\Validator.cpp">
+      <Filter>src\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Stepper.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Machine\UserOutputs.cpp">
+      <Filter>src\Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Configuration\Tokenizer.cpp">
+      <Filter>src\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\WifiConfig.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\PinAttributes.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Channel.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Motors\UnipolarMotor.cpp">
+      <Filter>src\Motors</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Machine\I2SOBus.cpp">
+      <Filter>src\Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\Authentication.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\CoolantControl.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\GCode.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\StackTrace\debug_helpers.cpp">
+      <Filter>src\StackTrace</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pin.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\NotificationsService.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\PinUsers\PwmPin.cpp">
+      <Filter>src\PinUsers</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\Commands.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Machine\Homing.cpp">
+      <Filter>src\Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\PWMSpindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\InputBuffer.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Kinematics\Midtbot.cpp">
+      <Filter>src\Kinematics</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Kinematics\WallPlotter.cpp">
+      <Filter>src\Kinematics</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Kinematics\Cartesian.cpp">
+      <Filter>src\Kinematics</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Configuration\Parser.cpp">
+      <Filter>src\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\lineedit.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Protocol.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\PinCapabilities.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\BTConfig.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Limits.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\VoidPinDetail.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\JSONEncoder.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Machine\MachineConfig.cpp">
+      <Filter>src\Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\WebSettings.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Planner.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Jog.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Logging.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Configuration\Generator.cpp">
+      <Filter>src\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\Laser.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\TelnetServer.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Probe.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\GPIOPinDetail.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\NullSpindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Machine\LimitPin.cpp">
+      <Filter>src\Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\ErrorPinDetail.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Control.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Configuration\LegacySettingRegistry.cpp">
+      <Filter>src\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Serial.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\WebServer.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\YL620Spindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\SDCard.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\RelaySpindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\10vSpindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Motors\NullMotor.cpp">
+      <Filter>src\Motors</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\VFDSpindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\WebUI\Serial2Socket.cpp">
+      <Filter>src\WebUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Motors\StandardStepper.cpp">
+      <Filter>src\Motors</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\CustomCode.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Custom\oled_tiny.cpp">
+      <Filter>src\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Custom\oled_io.cpp">
+      <Filter>src\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Configuration\AfterParse.cpp">
+      <Filter>src\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Configuration\Completer.cpp">
+      <Filter>src\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Motors\MotorDriver.cpp">
+      <Filter>src\Motors</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\DebugPinDetail.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Spindles\Spindle.cpp">
+      <Filter>src\Spindles</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\xmodem.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Machine\SPIBus.cpp">
+      <Filter>src\Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Motors\StepStick.cpp">
+      <Filter>src\Motors</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\LedcPin.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\PinOptionsParser.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\I2SO.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\nvs.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\Print.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\SDFS.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\SPI.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\SPIFFS.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\Stream.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\WString.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\Arduino.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\esp32-hal-timer.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\ExceptionHelper.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\FS.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\Configuration\YamlParser.cpp">
+      <Filter>test\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\Configuration\YamlTreeBuilder.cpp">
+      <Filter>test\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\Configuration\YamlComplete.cpp">
+      <Filter>test\Configuration</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\Pins\PinOptionParsing.cpp">
+      <Filter>test\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\Pins\Undefined.cpp">
+      <Filter>test\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\Pins\BasicGPIO.cpp">
+      <Filter>test\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\Pins\ErrorPinTest.cpp">
+      <Filter>test\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\Pins\GPIO.cpp">
+      <Filter>test\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\TestFrameworkTest.cpp">
+      <Filter>test</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\test_main.cpp">
+      <Filter>test</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\TestFactory.cpp">
+      <Filter>test</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\driver\dac.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\driver\ledc.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\soc\ledc_struct.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\freertos\Queue.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\driver\rmt.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\freertos\Task.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\driver\uartdriver.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\StartupLog.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\version.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Machine\I2CBus.cpp">
+      <Filter>src\Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Extenders\PinExtenderDriver.cpp">
+      <Filter>src\Extenders</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Extenders\Extenders.cpp">
+      <Filter>src\Extenders</Filter>
+    </ClCompile>
+    <ClCompile Include="X86TestSupport\TestSupport\Wire.cpp">
+      <Filter>X86TestSupport</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Pins\ExtPinDetail.cpp">
+      <Filter>src\Pins</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\src\Extenders\I2CExtender.cpp">
+      <Filter>src\Extenders</Filter>
+    </ClCompile>
+    <ClCompile Include="FluidNC\test\Extender\I2CExtenderTests.cpp">
+      <Filter>test\Extender</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="FluidNC\src\Motors\Dynamixel2.md">
+      <Filter>src\Motors</Filter>
+    </None>
+    <None Include="FluidNC\src\Configuration\Parser.md">
+      <Filter>src\Configuration</Filter>
+    </None>
+    <None Include="FluidNC\src\Spindles\H2ASpindle.md">
+      <Filter>src\Spindles</Filter>
+    </None>
+    <None Include="FluidNC\src\Configuration\_Overview.md">
+      <Filter>src\Configuration</Filter>
+    </None>
+    <None Include="FluidNC\src\Configuration\ConfigurationHandlers.md">
+      <Filter>src\Configuration</Filter>
+    </None>
+    <None Include="FluidNC\src\user_io.md">
+      <Filter>src</Filter>
+    </None>
+    <None Include="FluidNC\src\Stepper.md">
+      <Filter>src</Filter>
+    </None>
+    <None Include="FluidNC\src\Configuration\GenericFactory.md">
+      <Filter>src\Configuration</Filter>
+    </None>
+    <None Include="FluidNC\test\UnitTests.md">
+      <Filter>test</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="X86TestSupport\TestSupport\TODO.txt">
+      <Filter>X86TestSupport</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
